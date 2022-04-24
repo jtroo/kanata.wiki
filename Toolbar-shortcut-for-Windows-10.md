@@ -14,18 +14,18 @@ To follow this guide precisely, this new document, the kanata.exe executable, an
 
 3. Edit your document.
 
-Type `kanata.exe --cfg <config_file>`. Replace `<config_file>` with your file, in the example it's `jtroo.kbd`.
-When done, save and close.
-
 ![edit](https://user-images.githubusercontent.com/6634136/164958110-3e32a536-e218-4798-a6bb-eed7329d616b.png)
 
 ![bat-content](https://user-images.githubusercontent.com/6634136/164958112-90f49c6f-e633-4228-ad5c-b9202ec22b4f.png)
 
+Type `kanata.exe --cfg <config_file>`. Replace `<config_file>` with your file, in the example it's `jtroo.kbd`.
+When done, save and close.
+
 4. Make a shortcut. Rename it to anything you want.
 
-In the example the shortcut is renamed to `kanata`
-
 ![create-shortcut](https://user-images.githubusercontent.com/6634136/164958145-e95c2bda-71c5-4c42-b64e-58c125f42aad.png)
+
+In the example the shortcut is renamed to `kanata`
 
 5. Edit the properties of the shortcut
 
