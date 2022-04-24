@@ -29,7 +29,7 @@ In the example the shortcut is renamed to `kanata`
 
 5. Edit the properties of the shortcut
 
-![create-shortcut](https://user-images.githubusercontent.com/6634136/164958172-94832f68-157f-4111-bc6b-3bdfe7c969b4.png)
+![edit-properties](https://user-images.githubusercontent.com/6634136/164958310-d71dc227-f782-4f9a-99cc-4cdb97d83913.png)
 
 6. Prepend `cmd.exe /c ` to the current contents of the `Target:` field.
 
