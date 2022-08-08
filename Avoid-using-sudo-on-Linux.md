@@ -1,26 +1,37 @@
 # Instructions
 
-In Linux, kanata needs to be able to access the input and uinput subsystem to inject events. To do this, your user needs to have permissions. To achieve this, take the following steps:
+In Linux, kanata needs to be able to access the input and uinput subsystem to inject events. To do this, your user needs to have permissions. To achieve this follow the steps in this page.
 
-1. If the uinput group does not exist, create a new group with:
+### 1. If the uinput group does not exist, create a new group
 
-    # Make sure the uinput group exists
-    sudo groupadd uinput
+```bash
+sudo groupadd uinput
+```
 
-2.Add your user to the input and the uinput group:
+### 2. Add your user to the input and the uinput group
 
-    sudo usermod -aG input username
-    sudo usermod -aG uinput username
+```bash
+sudo usermod -aG input $USER
+sudo usermod -aG uinput $USER
+```
 
 Make sure that it's effective by running `groups`. You might have to logout and login.
 
-3. Make sure the uinput device file has the right permissions: Add a udev rule (in either /etc/udev/rules.d or /lib/udev/rules.d) with the following content:
+### 3. Make sure the uinput device file has the right permissions.
 
-    KERNEL=="uinput", MODE="0660", GROUP="uinput", OPTIONS+="static_node=uinput"
+Add a udev rule (in either `/etc/udev/rules.d` or `/lib/udev/rules.d`) with the following content:
 
-4. Make sure the uinput drivers are loaded. You may need to run this command whenever you start kanata for the first time.
+```
+KERNEL=="uinput", MODE="0660", GROUP="uinput", OPTIONS+="static_node=uinput"
+```
 
-    sudo modprobe uinput
+### 4. Make sure the uinput drivers are loaded
+
+You may need to run this command whenever you start kanata for the first time:
+
+```
+sudo modprobe uinput
+```
 
 # Credits
 
