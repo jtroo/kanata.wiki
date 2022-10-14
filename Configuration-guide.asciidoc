@@ -1,7 +1,4 @@
 = Configuration
-:toc:
-:toc-placement!:
-:toc-title!:
 
 This document describes how to create a kanata configuration file. The kanata
 configuration file will determine your keyboard behaviour upon running kanata.
@@ -18,7 +15,6 @@ part of the project, please be welcome to make a pull request or file an issue.
 '''
 
 [[table-of-contents]]
-toc::[]
 
 == Comments
 
