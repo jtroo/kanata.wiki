@@ -1,3 +1,7 @@
+= Deprecation notice
+
+This article is deprecated. It was an experiment in using the Github wiki for its table of contents functionality. However, I like the functonality of the .adoc table of contents better. See the [primary config doc](https://github.com/jtroo/kanata/blob/main/docs/config.adoc).
+
 = Configuration
 
 This document describes how to create a kanata configuration file. The kanata
