@@ -2,6 +2,16 @@
 
 In Linux, kanata needs to be able to access the input and uinput subsystem to inject events. To do this, your user needs to have permissions. Follow the steps in this page to obtain user permissions.
 
+NOTE: giving your login user input/uinput permissions puts you at risk of being keylogged
+or getting malicious key inputs sent into your system,
+if you choose to run malicious programs on your system.
+If you care a lot about that risk,
+you should follow the instructions below with a different user
+and start up kanata with that user,
+or use something like [systemd](https://github.com/jtroo/kanata/discussions/130)
+to run kanata on startup.
+Never run untrusted code on your system though 😉.
+
 ### 1. If the uinput group does not exist, create a new group
 
 ```bash
