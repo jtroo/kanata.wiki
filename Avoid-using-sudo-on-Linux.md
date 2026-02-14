@@ -1,3 +1,8 @@
+# Notice
+
+This page is unmaintained. Please instead see the docs file: [docs/setup-linux.md](https://github.com/jtroo/kanata/blob/main/docs/setup-linux.md).
+
+
 # Instructions
 
 In Linux, kanata needs to be able to access the input and uinput subsystem to inject events. To do this, your user needs to have permissions. Follow the steps in this page to obtain user permissions.
